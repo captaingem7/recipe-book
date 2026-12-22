@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Recipe Book",
+    "slug": "recipe-book",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "plugins": ["expo-font", "expo-status-bar"]
+  }
+}

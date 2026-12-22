@@ -1,0 +1,237 @@
+[
+  {
+    "id": "masala-omelette",
+    "name": "Masala Omelette",
+    "image": "https://raw.githubusercontent.com/captaingem7/recipe-book/main/assets/recipes/masala-omelette.png",
+    "time": 10,
+    "category": "Breakfast",
+    "ingredients": [
+      "2 eggs",
+      "1 small onion, chopped",
+      "1 small tomato, chopped",
+      "1 green chilli, chopped",
+      "1 tbsp coriander leaves",
+      "Salt and turmeric to taste",
+      "1 tsp oil"
+    ],
+    "steps": [
+      "Beat the eggs with salt and turmeric.",
+      "Stir in the onion, tomato, chilli and coriander.",
+      "Heat the oil in a pan and pour in the mixture.",
+      "Cook on medium heat until set, flip, and cook until the egg is firm."
+    ]
+  },
+  {
+    "id": "poha",
+    "name": "Vegetable Poha",
+    "image": "https://raw.githubusercontent.com/captaingem7/recipe-book/main/assets/recipes/poha.png",
+    "time": 20,
+    "category": "Breakfast",
+    "ingredients": [
+      "2 cups thick poha",
+      "1 onion, chopped",
+      "1/2 cup green peas",
+      "2 tbsp peanuts",
+      "1 tsp mustard seeds",
+      "8 curry leaves",
+      "1/2 tsp turmeric",
+      "Salt, lemon juice and coriander",
+      "1 tbsp oil"
+    ],
+    "steps": [
+      "Rinse the poha and drain it well.",
+      "Fry the peanuts in oil and set aside.",
+      "Splutter mustard seeds and curry leaves, then cook the onion and peas.",
+      "Add turmeric, salt and poha and toss gently.",
+      "Cover for 2 minutes, then top with peanuts, lemon juice and coriander."
+    ]
+  },
+  {
+    "id": "banana-pancakes",
+    "name": "Fluffy Banana and Oat Pancakes with Honey and Toasted Almonds",
+    "image": "https://raw.githubusercontent.com/captaingem7/recipe-book/main/assets/recipes/banana-pancakes.png",
+    "time": 25,
+    "category": "Breakfast",
+    "ingredients": [
+      "1 ripe banana",
+      "1 cup oats",
+      "1 egg",
+      "1/2 cup milk",
+      "1 tsp baking powder",
+      "Butter for the pan",
+      "Honey and toasted almonds to serve"
+    ],
+    "steps": [
+      "Blend the banana, oats, egg, milk and baking powder until smooth.",
+      "Rest the batter for 5 minutes.",
+      "Cook small ladlefuls in a buttered pan until bubbles appear.",
+      "Flip and cook for 1 more minute.",
+      "Serve with honey and almonds."
+    ]
+  },
+  {
+    "id": "veg-fried-rice",
+    "name": "Vegetable Fried Rice",
+    "image": "https://raw.githubusercontent.com/captaingem7/recipe-book/main/assets/recipes/veg-fried-rice.png",
+    "time": 25,
+    "category": "Lunch",
+    "ingredients": [
+      "3 cups cooked, cooled rice",
+      "1 carrot, diced",
+      "1/2 cup beans, chopped",
+      "1/2 capsicum, diced",
+      "3 spring onions",
+      "2 cloves garlic",
+      "2 tbsp soy sauce",
+      "2 tbsp oil"
+    ],
+    "steps": [
+      "Heat the oil in a wide pan on high heat.",
+      "Fry the garlic for a few seconds.",
+      "Add the vegetables and stir-fry for 3 minutes.",
+      "Add the rice and soy sauce and toss until hot.",
+      "Finish with spring onions."
+    ]
+  },
+  {
+    "id": "rajma-chawal",
+    "name": "Rajma Chawal",
+    "image": "https://raw.githubusercontent.com/captaingem7/recipe-book/main/assets/recipes/rajma-chawal.png",
+    "time": 60,
+    "category": "Lunch",
+    "ingredients": [
+      "1 cup kidney beans, soaked overnight",
+      "2 onions, chopped",
+      "3 tomatoes, pureed",
+      "1 tbsp ginger-garlic paste",
+      "2 tsp rajma masala",
+      "1 tsp cumin seeds",
+      "Salt and 2 tbsp oil",
+      "Cooked rice to serve"
+    ],
+    "steps": [
+      "Pressure cook the soaked beans with salt until completely soft.",
+      "Fry cumin and onions in oil until golden.",
+      "Add ginger-garlic paste, tomato and masala and cook until thick.",
+      "Add the beans with their water and simmer for 15 minutes.",
+      "Serve hot over rice."
+    ]
+  },
+  {
+    "id": "greek-salad",
+    "name": "Greek Salad",
+    "image": "https://raw.githubusercontent.com/captaingem7/recipe-book/main/assets/recipes/greek-salad.png",
+    "time": 15,
+    "category": "Lunch",
+    "ingredients": [
+      "1 cucumber",
+      "3 tomatoes",
+      "1/2 red onion",
+      "1/2 capsicum",
+      "10 black olives",
+      "100 g feta cheese",
+      "2 tbsp olive oil",
+      "1 tsp dried oregano"
+    ],
+    "steps": [
+      "Cut the vegetables into large pieces.",
+      "Toss them with the olives in a bowl.",
+      "Top with feta and oregano.",
+      "Drizzle with olive oil and serve."
+    ]
+  },
+  {
+    "id": "veg-sandwich",
+    "name": "Grilled Vegetable Sandwich",
+    "image": "https://raw.githubusercontent.com/captaingem7/recipe-book/main/assets/recipes/veg-sandwich.png",
+    "time": 15,
+    "category": "Snacks",
+    "ingredients": [
+      "4 slices bread",
+      "1 boiled potato, sliced",
+      "1 tomato, sliced",
+      "1/2 cucumber, sliced",
+      "2 tbsp green chutney",
+      "1 tbsp butter",
+      "Chaat masala"
+    ],
+    "steps": [
+      "Butter the bread and spread chutney on two slices.",
+      "Layer the vegetables and sprinkle chaat masala.",
+      "Close the sandwiches.",
+      "Grill until crisp and golden on both sides."
+    ]
+  },
+  {
+    "id": "samosa",
+    "name": "Potato Samosa",
+    "image": "https://raw.githubusercontent.com/captaingem7/recipe-book/main/assets/recipes/samosa.png",
+    "time": 50,
+    "category": "Snacks",
+    "ingredients": [
+      "2 cups plain flour",
+      "3 tbsp ghee",
+      "4 boiled potatoes",
+      "1/2 cup green peas",
+      "1 tsp cumin seeds",
+      "1 tsp garam masala",
+      "Salt",
+      "Oil for frying"
+    ],
+    "steps": [
+      "Rub ghee into the flour, add salt and water and knead a stiff dough.",
+      "Cook cumin, peas, potatoes and masala to make the filling.",
+      "Roll out ovals, cut in half and shape into cones.",
+      "Fill and seal the edges.",
+      "Fry on low to medium heat until golden."
+    ]
+  },
+  {
+    "id": "tomato-pasta",
+    "name": "Tomato Basil Pasta",
+    "image": "https://raw.githubusercontent.com/captaingem7/recipe-book/main/assets/recipes/tomato-pasta.png",
+    "time": 30,
+    "category": "Dinner",
+    "ingredients": [
+      "200 g pasta",
+      "4 ripe tomatoes, chopped",
+      "3 cloves garlic",
+      "A handful of basil",
+      "2 tbsp olive oil",
+      "Salt, pepper and chilli flakes",
+      "Parmesan to serve"
+    ],
+    "steps": [
+      "Boil the pasta in salted water.",
+      "Fry the garlic gently in olive oil.",
+      "Add the tomatoes and cook until saucy.",
+      "Toss in the drained pasta and basil.",
+      "Season and top with parmesan."
+    ]
+  },
+  {
+    "id": "paneer-butter-masala",
+    "name": "Paneer Butter Masala",
+    "image": "https://raw.githubusercontent.com/captaingem7/recipe-book/main/assets/recipes/paneer-butter-masala.png",
+    "time": 40,
+    "category": "Dinner",
+    "ingredients": [
+      "250 g paneer, cubed",
+      "4 tomatoes",
+      "1 onion",
+      "10 cashews",
+      "2 tbsp butter",
+      "1/4 cup cream",
+      "1 tsp chilli powder",
+      "1 tsp garam masala",
+      "Salt"
+    ],
+    "steps": [
+      "Simmer the tomatoes, onion and cashews until soft, then blend.",
+      "Melt the butter and add the chilli powder.",
+      "Pour in the puree and cook for 10 minutes.",
+      "Add paneer, garam masala and salt.",
+      "Stir in the cream and serve."
+    ]
+  }
+]
